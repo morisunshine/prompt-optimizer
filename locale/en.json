@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt optimizer",
+    "description": "Click “Improve prompt” beside Send to rewrite a plain-text draft with the session model. The result appears in the composer for editing, undo, or sending when ready. Improvement makes one model request."
+  }
+}
